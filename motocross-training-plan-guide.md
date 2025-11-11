@@ -1,14 +1,14 @@
-# 4-Week Motocross Training Plan - User Guide
+# 8-Week Motocross Training Plan - User Guide
 
 ## Overview
 
-This evidence-based training program is designed for a 43-year-old male motocross rider recovering from 3 months of detraining due to shoulder injury. The plan focuses on:
+This evidence-based training program is designed for a 43-year-old male motocross rider recovering from 3 months of detraining due to shoulder injury. The 8-week periodized plan focuses on:
 
 - **Rapid fitness restoration** using muscle memory and progressive overload
-- **Cardiovascular recovery** emphasizing heart rate recovery and VO2max
+- **Cardiovascular recovery** emphasizing heart rate recovery and VO2max through running and rowing
 - **Shoulder-safe strength training** avoiding anterior deltoid stress
 - **On-bike skill development** with gradual intensity progression
-- **Masters athlete considerations** with adequate recovery
+- **Masters athlete considerations** with adequate recovery and proper periodization
 
 ---
 
@@ -26,10 +26,10 @@ This evidence-based training program is designed for a 43-year-old male motocros
 
 | Week | Strength Intensity | Cardio Focus | On-Bike Intensity | Volume Change |
 |------|-------------------|--------------|-------------------|---------------|
-| **1** | 60% 1RM | Base + HIIT intro | Technique/light | Baseline |
-| **2** | 65-68% 1RM | Base + HIIT | Moderate motos | +10-15% |
-| **3** | 70-72% 1RM | HIIT emphasis | Race pace motos | +10-15% |
-| **4** | 73-75% 1RM | Peak intervals | Race simulation | +5-10% |
+| **1-2** | 60-68% 1RM | Rowing base + Running HIIT | Technique/moderate | Foundation phase |
+| **3-4** | 70-75% 1RM | Rowing HIIT + Running intervals | Race pace motos | Development phase |
+| **5-6** | 75-77% 1RM | Peak intervals (rowing & running) | Extended race simulation | Intensification phase |
+| **7-8** | 65-77% 1RM taper | Reduced volume maintenance | Competition preparation | Taper/deload |
 
 ---
 
@@ -37,9 +37,10 @@ This evidence-based training program is designed for a 43-year-old male motocros
 
 ### Column Definitions
 
-- **Week**: Training week (1-4)
+- **Week**: Training week (1-8)
 - **Day**: Day number within week (1-7)
 - **Day_of_Week**: Calendar day name
+- **Calendar_Date**: Specific date for the training session (starting November 11, 2025)
 - **Session_Type**: Type of training (Lower Body Strength, Cardiovascular, Upper Body Strength, On-Bike Riding, REST)
 - **Exercise**: Specific exercise name
 - **Sets**: Number of sets to perform
@@ -224,24 +225,44 @@ If you don't know your 1RM, use this conservative estimation method:
 - Heart rate should drop 40-50 bpm during recovery intervals (improves with training)
 - Cool-down is NOT optional - allows parasympathetic recovery
 
-#### Cycling vs. Running
+#### Rowing vs. Running
 
-**Use Cycling When**:
-- Recovery from previous hard session still ongoing
-- Joint soreness present (knees, ankles)
-- Tuesday sessions (lower impact before Wednesday strength)
+**Use Rowing When**:
+- Tuesday sessions (develops posterior chain and grip strength)
+- Lower impact cardiovascular training needed
+- Emphasis on pulling strength and back development
+- Want to reduce lower body impact while maintaining cardio
 
 **Use Running When**:
+- Friday sessions (HIIT emphasis)
 - Feeling fresh and recovered
-- Want maximum calorie burn
-- Friday sessions (HIIT day, no strength session following)
-- Prefer functional lower body loading
+- Want maximum calorie burn and bone density stimulus
+- Prefer functional lower body loading that transfers to standing on bike
 
 ---
 
+### Rowing Technique Notes
+
+**Proper Rowing Form**:
+- **Catch Position**: Shins vertical, arms straight, shoulders forward of hips
+- **Drive Phase**: Legs push first (60% power), then back swing (20%), then arms pull (20%)
+- **Finish Position**: Legs flat, slight backward lean, handle to lower ribs
+- **Recovery**: Arms away, body forward, then knees bend
+- **Stroke Rate (SPM)**: Strokes per minute
+  - Easy: 16-18 SPM
+  - Steady-state: 20-22 SPM
+  - HIIT: 26-30 SPM
+- **Power Distribution**: Focus on leg drive, not just pulling with arms
+
+**Benefits for Motocross**:
+- Develops posterior chain (glutes, hamstrings, back)
+- Builds grip endurance for handlebar control
+- Strengthens core in similar position to riding stance
+- Low-impact cardiovascular training
+
 ## On-Bike Training Progression
 
-### Week 1: Foundation & Technique
+### Weeks 1-2: Foundation & Technique
 
 **Focus**: Neuromuscular re-patterning, confidence building, shoulder assessment
 
@@ -255,7 +276,7 @@ If you don't know your 1RM, use this conservative estimation method:
 
 **Shoulder Management**: Avoid aggressive jumping, minimize hard landings
 
-### Week 2: Volume Increase & Intensity Introduction
+### Weeks 3-4: Development Phase
 
 **Focus**: Endurance building, moderate intensity motos, starts introduction
 
@@ -271,7 +292,7 @@ If you don't know your 1RM, use this conservative estimation method:
 
 **Progression Marker**: Can complete both 15-min motos at consistent pace without excessive fatigue
 
-### Week 3: Race Intensity & Technical Skills
+### Weeks 5-6: Intensification Phase
 
 **Focus**: Race-pace efforts, jumping return, increased starts
 
@@ -288,7 +309,7 @@ If you don't know your 1RM, use this conservative estimation method:
 
 **Progression Marker**: Heart rate recovers to <120 bpm within 5 minutes of moto end
 
-### Week 4: Race Simulation & Peak Performance
+### Weeks 7-8: Competition Preparation & Taper
 
 **Focus**: Full race simulation, maximum moto length, confidence peak
 
@@ -481,9 +502,9 @@ If you don't know your 1RM, use this conservative estimation method:
 
 ---
 
-## Transition to Maintenance Phase (Week 5+)
+## Transition to Maintenance Phase (Week 9+)
 
-After completing this 4-week intensive program, you have two options:
+After completing this 8-week periodized program, you have two options:
 
 ### Option A: Maintenance Phase (Recommended)
 
@@ -499,18 +520,17 @@ After completing this 4-week intensive program, you have two options:
 
 **Duration**: 4-8 weeks before returning to another build phase
 
-### Option B: Continued Build Phase
+### Option B: Race Season Continuation
 
-**Goal**: Further fitness improvements
+**Goal**: Maintain peak fitness during race season
 
 **Weekly Structure**:
-- Repeat Week 3-4 protocols for 2 additional weeks
-- Then insert 1 deload week (50% volume, same intensity)
-- Resume progressive overload after deload
+- 2 days strength training (1 lower, 1 upper) - maintenance intensity
+- 1 day cardiovascular training (alternating rowing and running) - 45 min
+- 1-2 days on-bike riding/racing
+- 2-3 days complete rest
 
-**⚠️ Warning**: Risk of overtraining increases without periodization
-
-**Recommended**: Work with coach or use structured program
+**⚠️ Note**: The 8-week program includes proper periodization with Weeks 7-8 serving as a taper. You're now ready for competition or can repeat the cycle with 1 week of complete rest first.
 
 ---
 
@@ -596,27 +616,30 @@ After completing this 4-week intensive program, you have two options:
 4. **Listen to Your Body**: Pain is a signal, not a challenge to overcome
 5. **Patience**: 4 weeks is just the beginning - long-term consistency wins
 
-### Expected Outcomes After 4 Weeks
+### Expected Outcomes After 8 Weeks
 
 **Physiological**:
-- VO2max improvement: 5-10%
-- Muscular strength: 15-20% increase
-- Heart rate recovery: 5-10 bpm faster at 1-minute post-exercise
-- Muscular endurance: 20-30% improvement
-- Body composition: 2-4 lbs fat loss (if nutrition dialed in)
+- VO2max improvement: 10-15%
+- Muscular strength: 20-30% increase
+- Heart rate recovery: 10-15 bpm faster at 1-minute post-exercise
+- Muscular endurance: 30-40% improvement
+- Body composition: 4-8 lbs fat loss (if nutrition dialed in)
+- Grip strength: 25-35% improvement
 
 **On-Bike Performance**:
-- Confidence return to pre-injury levels
-- Ability to complete 25-minute motos at race pace
-- Improved bike control and body positioning
-- Faster lap times with less perceived effort
-- Better recovery between motos
+- Full confidence return to pre-injury levels
+- Ability to complete 30+ minute motos at race pace consistently
+- Significantly improved bike control and body positioning
+- Faster lap times with reduced perceived effort
+- Excellent recovery between motos
+- Race-ready fitness and skills
 
 **Injury Status**:
-- Shoulder should be pain-free with full range of motion
+- Shoulder should be fully rehabilitated and pain-free
+- Full range of motion without restriction
 - No compensatory pain patterns
-- Ready for normal riding activities
-- Rotator cuff strength improved significantly
+- Ready for competitive racing
+- Rotator cuff strength significantly above pre-injury baseline
 
 ---
 
@@ -635,5 +658,8 @@ If you have questions about the program or need modifications:
 
 **Good luck with your training! Stay safe, be patient, and trust the process.**
 
-*Program designed based on academic research in sports science, masters athlete training, detraining/retraining protocols, and motorsports physiology. See motocross-training-academic-research.md for full evidence base.*
+*This 8-week periodized program is designed based on academic research in sports science, masters athlete training, detraining/retraining protocols, and motorsports physiology. The program incorporates running for high-impact functional training and rowing for posterior chain development and grip strength - both critical for motocross performance. See motocross-training-academic-research.md for full evidence base.*
+
+**Program Start Date**: November 11, 2025 (Tuesday)
+**Program End Date**: January 5, 2026 (Monday)
 

@@ -1,4 +1,4 @@
-# 4-Week Motocross Training - Quick Reference
+# 8-Week Motocross Training - Quick Reference
 
 ## Your Stats (Fill In)
 
@@ -16,12 +16,14 @@
 | Day | Session | Time | Key Focus |
 |-----|---------|------|-----------|
 | **MON** | Lower Body Strength | 60-75 min | Legs, Core, Shoulder Prehab |
-| **TUE** | Cardio (Cycling) | 50-65 min | Aerobic Base or HIIT |
+| **TUE** | Cardio (Rowing) | 50-65 min | Aerobic Base or HIIT Rowing |
 | **WED** | Upper Body Strength | 60-75 min | Back, Grip, Shoulder Safety |
 | **THU** | REST | All day | Sleep 8+ hrs, Protein 1.6g/kg+ |
 | **FRI** | Cardio (Running HIIT) | 40-55 min | High Intensity Intervals |
-| **SAT** | On-Bike Riding | 80-110 min | Skills & Motos |
+| **SAT** | On-Bike Riding | 80-120 min | Skills & Motos |
 | **SUN** | REST | All day | Sleep 8+ hrs, Recovery |
+
+**Program Duration**: 8 weeks (November 11, 2025 - January 5, 2026)
 
 ---
 
@@ -33,6 +35,10 @@
 | **2** | 65-68% | _____ lbs | _____ lbs |
 | **3** | 70-72% | _____ lbs | _____ lbs |
 | **4** | 73-75% | _____ lbs | _____ lbs |
+| **5** | 75-76% | _____ lbs | _____ lbs |
+| **6** | 73-77% | _____ lbs | _____ lbs |
+| **7** | 65-77% taper | _____ lbs | _____ lbs |
+| **8** | 65-70% deload | _____ lbs | _____ lbs |
 
 **Calculate**: Your 1RM × percentage = training weight for that week
 
@@ -99,19 +105,30 @@
 
 ## HIIT Protocol Quick Reference
 
-### Week 1-2
-- **Warm-up**: 10 min easy
-- **Intervals**: 4-5 rounds
-  - WORK: 3 min @ 85-88% HRmax (150-156 bpm)
-  - REST: 2 min @ 60-65% HRmax (106-115 bpm)
-- **Cool-down**: 10 min easy
+### Running HIIT (Fridays)
 
-### Week 3-4
-- **Warm-up**: 10 min easy
-- **Intervals**: 6 rounds
-  - WORK: 4 min @ 88-92% HRmax (156-163 bpm)
-  - REST: 3 min @ 60-65% HRmax (106-115 bpm)
-- **Cool-down**: 10 min easy
+**Week 1-2**
+- 4-5 rounds: 3 min WORK @ 85-88% HRmax, 2 min recovery
+
+**Week 3-4**
+- 6 rounds: 4 min WORK @ 88-92% HRmax, 3 min recovery
+
+**Week 5-6**
+- 7 rounds: 4 min WORK @ 88-92% HRmax, 3 min recovery
+
+**Week 7-8**
+- 5 rounds: 3 min WORK @ 87-90% HRmax, 2 min recovery (taper)
+
+### Rowing HIIT (Tuesdays, Weeks 3-5+)
+
+**Week 3-5**
+- 4-5 rounds: 4 min WORK @ 88-92% HRmax (stroke rate 26-28 SPM), 3 min recovery
+
+**Week 7**
+- 4 rounds: 4 min WORK @ 88-92% HRmax (reduced volume)
+
+**Steady-State Rowing** (Weeks 1-2, 4, 6, 8)
+- 30-50 min @ 70-77% HRmax, stroke rate 20-22 SPM
 
 **Critical**: 48+ hours between HIIT sessions | Never on consecutive days
 
@@ -125,6 +142,10 @@
 | **2** | Volume | 15 min × 2 | Moderate | 5 starts practice |
 | **3** | Race Pace | 20 min × 2 | High | 8 starts, jumping |
 | **4** | Simulation | 25 min × 2 | Race Pace | 10 starts, full riding |
+| **5** | Extended | 28 min × 2 | Race Pace | 10 starts, whoops drills |
+| **6** | Peak | 30 min × 2 | Race Pace | 12 starts, all skills |
+| **7** | Taper | 25 min × 2 | Race Pace | 8 starts, quality focus |
+| **8** | Deload | 30 min × 1 | Race Pace | 6 starts, skill polish |
 
 ---
 
@@ -149,13 +170,18 @@
 | **2** | _____ | _____ | _____ | _____ | 30 min | _____ |
 | **3** | _____ | _____ | _____ | _____ | 40 min | _____ |
 | **4** | _____ | _____ | _____ | _____ | 50 min | _____ |
+| **5** | _____ | _____ | _____ | _____ | 56 min | _____ |
+| **6** | _____ | _____ | _____ | _____ | 60 min | _____ |
+| **7** | _____ | _____ | _____ | _____ | 50 min | _____ |
+| **8** | _____ | _____ | _____ | _____ | 30 min | _____ |
 
-**Expected Improvements**:
-- Resting HR: ↓ 3-5 bpm
-- Recovery HR: ↓ 5-10 bpm
-- Strength: ↑ 15-20%
-- Moto capacity: 12 min → 50 min total
-- Energy: ↑ 1-2 points
+**Expected Improvements After 8 Weeks**:
+- Resting HR: ↓ 5-8 bpm
+- Recovery HR: ↓ 10-15 bpm
+- Strength: ↑ 20-30%
+- Moto capacity: 12 min → 60 min total (peak week 6)
+- Energy: ↑ 2-3 points
+- Grip strength: ↑ 25-35%
 
 ---
 
@@ -208,13 +234,29 @@ A: No. More ≠ better at 43 with recent injury. Recovery = adaptation.
 
 ---
 
+## Cardiovascular Training Notes
+
+### Rowing Technique (Tuesdays)
+- **Stroke Rate**: 16-18 SPM (easy), 20-22 SPM (steady-state), 26-28 SPM (HIIT)
+- **Power Distribution**: 60% legs, 20% back, 20% arms
+- **Form**: Legs → Back → Arms on drive; reverse on recovery
+- **Benefits**: Posterior chain, grip strength, low-impact cardio
+
+### Running (Fridays)
+- **HIIT Focus**: High-intensity intervals for VO2max
+- **Terrain**: Prefer trails for ankle strengthening
+- **Impact**: Builds bone density and functional strength
+- **Benefits**: Transfers to standing bike position, explosive power
+
+---
+
 ## Motivational Reminders
 
 ✓ **Consistency > Intensity**: Show up, execute the plan, recover, repeat.  
 ✓ **Recovery IS Training**: Your body adapts during rest, not during workouts.  
 ✓ **Form Over Ego**: Perfect reps with lighter weight build long-term strength.  
 ✓ **Pain is Data**: Listen to your body - it's smarter than any program.  
-✓ **4 Weeks is the Start**: Long-term consistency builds lasting performance.
+✓ **8 Weeks is Structured Progress**: Foundation → Development → Intensification → Taper
 
 ---
 
@@ -229,7 +271,9 @@ Rate each workout immediately after completion:
 
 ---
 
-**Remember**: This program is evidence-based and designed specifically for a 43-year-old recovering from 3 months of detraining with shoulder injury. Trust the process, be patient with yourself, and prioritize safety above all else.
+**Remember**: This 8-week periodized program is evidence-based and designed specifically for a 43-year-old recovering from 3 months of detraining with shoulder injury. The program uses running for functional strength and rowing for posterior chain/grip development. Trust the process, be patient with yourself, and prioritize safety above all else.
+
+**Program Timeline**: November 11, 2025 (Start) → January 5, 2026 (Finish)
 
 **Let's get back on the bike stronger than before!** 🏍️💪
 

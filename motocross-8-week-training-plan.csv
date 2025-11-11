@@ -1,0 +1,350 @@
+Week,Day,Calendar_Date,Day_of_Week,Session_Type,Exercise,Sets,Reps,Duration_Min,Intensity_Percent_1RM,Intensity_Percent_HRmax,Rest_Between_Sets_Sec,Goal_Target,Notes
+1,1,2025-11-11,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Stroke rate 16-18 SPM; light resistance
+1,1,2025-11-11,Tuesday,Cardiovascular,Steady-State Rowing,1,N/A,30,N/A,70-75%,N/A,Build aerobic base and posterior chain,Stroke rate 20-22 SPM; focus on leg drive
+1,1,2025-11-11,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Stroke rate 16-18 SPM; monitor heart rate dropping below 120 bpm
+1,1,2025-11-11,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on lats and hamstrings
+
+1,2,2025-11-12,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+1,2,2025-11-12,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Light,N/A,30,Scapular retraction and posterior deltoid,Squeeze shoulder blades together
+1,2,2025-11-12,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,10 each,N/A,Light,N/A,30,Scapular stabilization,Lie prone on bench; thumbs up
+1,2,2025-11-12,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,12 per arm,N/A,65%,N/A,60,Back strength without anterior deltoid stress,Avoid torso rotation
+1,2,2025-11-12,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,12,N/A,65%,N/A,60,Upper back and lat development,Avoid leaning back excessively
+1,2,2025-11-12,Wednesday,Upper Body Strength,Seated Cable Rows,3,12,N/A,65%,N/A,60,Mid-back strength,Keep chest up; pull to sternum
+1,2,2025-11-12,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Light-Moderate,N/A,45,Posterior shoulder and upper back,Pull to face level; external rotation at end
+1,2,2025-11-12,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,45 sec,Moderate,N/A,90,Grip endurance for handlebars,Walk with controlled posture
+1,2,2025-11-12,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,20-30 sec,N/A,N/A,60,Grip strength and shoulder decompression,Relax shoulders; active hang
+1,2,2025-11-12,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+1,3,2025-11-13,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+1,4,2025-11-14,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails or road
+1,4,2025-11-14,Friday,Cardiovascular,HIIT Running: Work Interval,4,N/A,3,N/A,85-88%,240,Improve VO2max and HR recovery,Hard but sustainable; not all-out sprint
+1,4,2025-11-14,Friday,Cardiovascular,HIIT Running: Recovery Interval,4,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+1,4,2025-11-14,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Monitor HR drop; aim for <120 bpm
+1,4,2025-11-14,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+1,5,2025-11-15,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,15,N/A,N/A,N/A,Prepare body for bike work,Check bike and get comfortable
+1,5,2025-11-15,Saturday,On-Bike Riding,Technique Focus: Body Positioning Drills,1,N/A,20,N/A,N/A,N/A,Reestablish neuromuscular patterns,Standing/sitting transitions; weight distribution
+1,5,2025-11-15,Saturday,On-Bike Riding,Cornering Practice: Rut Riding,1,N/A,15,N/A,N/A,N/A,Technical skill development,Inside/outside lines; body position
+1,5,2025-11-15,Saturday,On-Bike Riding,Light Moto Simulation,1,N/A,12,N/A,N/A,5,Build confidence and endurance,Easy pace; focus on smoothness not speed
+1,5,2025-11-15,Saturday,On-Bike Riding,Braking Drills: Progressive Braking,1,N/A,10,N/A,N/A,N/A,Rebuild brake feel and control,Front/rear brake balance
+1,5,2025-11-15,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery and reflection,Slow laps; mental review of session
+1,5,2025-11-15,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+1,6,2025-11-16,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+1,7,2025-11-17,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+1,7,2025-11-17,Monday,Lower Body Strength,Goblet Squats,3,10,N/A,60%,N/A,90,Build leg strength and core stability,Keep chest up; weight close to chest
+1,7,2025-11-17,Monday,Lower Body Strength,Romanian Deadlifts,3,10,N/A,60%,N/A,90,Strengthen posterior chain,Slight knee bend; feel hamstring stretch
+1,7,2025-11-17,Monday,Lower Body Strength,Walking Lunges,3,10 per leg,N/A,Bodyweight,N/A,60,Improve balance and unilateral strength,Maintain upright torso
+1,7,2025-11-17,Monday,Lower Body Strength,Plank,3,N/A,45 sec,N/A,N/A,60,Core stability and shoulder safety,Neutral spine; squeeze glutes
+1,7,2025-11-17,Monday,Lower Body Strength,Side Plank,3,N/A,30 sec per side,N/A,N/A,60,Lateral core stability,Stack hips; avoid sagging
+1,7,2025-11-17,Monday,Lower Body Strength,Calf Raises,3,15,N/A,Bodyweight,N/A,45,Ankle stability for bike control,Full range of motion; pause at top
+1,7,2025-11-17,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light,N/A,30,Rotator cuff strengthening,Elbow at 90°; slow controlled movement
+1,7,2025-11-17,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+2,1,2025-11-18,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Stroke rate 16-18 SPM
+2,1,2025-11-18,Tuesday,Cardiovascular,Steady-State Rowing,1,N/A,35,N/A,72-76%,N/A,Build aerobic base,Stroke rate 20-22 SPM; increase 5 min from Week 1; slightly higher intensity
+2,1,2025-11-18,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Monitor heart rate recovery
+2,1,2025-11-18,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on lats and hamstrings
+
+2,2,2025-11-19,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+2,2,2025-11-19,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Light,N/A,30,Scapular retraction,Consistent with Week 1
+2,2,2025-11-19,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Light,N/A,30,Scapular stabilization,Add 2 reps from Week 1
+2,2,2025-11-19,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,12 per arm,N/A,68%,N/A,60,Back strength progression,Slight weight increase
+2,2,2025-11-19,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,12,N/A,68%,N/A,60,Upper back and lat development,Increase weight slightly
+2,2,2025-11-19,Wednesday,Upper Body Strength,Seated Cable Rows,3,12,N/A,68%,N/A,60,Mid-back strength,Increase weight slightly
+2,2,2025-11-19,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Increase resistance from Week 1
+2,2,2025-11-19,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Moderate,N/A,90,Grip endurance progression,Add 15 seconds or 5-10 lbs
+2,2,2025-11-19,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,30-40 sec,N/A,N/A,60,Grip strength progression,Increase hang time
+2,2,2025-11-19,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+2,3,2025-11-20,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+2,4,2025-11-21,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails
+2,4,2025-11-21,Friday,Cardiovascular,HIIT Running: Work Interval,5,N/A,3,N/A,86-89%,240,Improve VO2max and HR recovery,Add 1 interval from Week 1
+2,4,2025-11-21,Friday,Cardiovascular,HIIT Running: Recovery Interval,5,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+2,4,2025-11-21,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Monitor HR drop; should be faster than Week 1
+2,4,2025-11-21,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+2,5,2025-11-22,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,12,N/A,N/A,N/A,Prepare body for bike work,Shorter warm-up than Week 1
+2,5,2025-11-22,Saturday,On-Bike Riding,Technique Focus: Line Selection Drills,1,N/A,15,N/A,N/A,N/A,Improve decision-making,Multiple line choices; smooth transitions
+2,5,2025-11-22,Saturday,On-Bike Riding,Cornering Practice: Speed Increase,1,N/A,15,N/A,N/A,N/A,Technical skill development,Higher speed than Week 1; maintain control
+2,5,2025-11-22,Saturday,On-Bike Riding,Moderate Moto #1,1,N/A,15,N/A,Moderate,10,Build race-specific endurance,Moderate pace; sustainable
+2,5,2025-11-22,Saturday,On-Bike Riding,Moderate Moto #2,1,N/A,15,N/A,Moderate,10,Build race-specific endurance,Maintain consistency with Moto #1
+2,5,2025-11-22,Saturday,On-Bike Riding,Starts Practice: 5 Starts,5,N/A,N/A,N/A,N/A,3 between starts,Explosive power and technique,Focus on reaction time and first 3 turns
+2,5,2025-11-22,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; mental review of session
+2,5,2025-11-22,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+2,6,2025-11-23,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+2,7,2025-11-24,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+2,7,2025-11-24,Monday,Lower Body Strength,Goblet Squats,3,12,N/A,65%,N/A,90,Progress volume,Slightly heavier than Week 1
+2,7,2025-11-24,Monday,Lower Body Strength,Romanian Deadlifts,3,10,N/A,65%,N/A,90,Strengthen posterior chain,Increase weight from Week 1
+2,7,2025-11-24,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 10-15lb DBs,N/A,60,Unilateral strength and balance,Back foot elevated; upright torso
+2,7,2025-11-24,Monday,Lower Body Strength,Plank,3,N/A,60 sec,N/A,N/A,60,Core stability progression,Add 15 seconds from Week 1
+2,7,2025-11-24,Monday,Lower Body Strength,Pallof Press,3,12 per side,N/A,Light-Moderate,N/A,60,Anti-rotation core strength,Critical for bike control
+2,7,2025-11-24,Monday,Lower Body Strength,Single-Leg Calf Raises,3,12 per leg,N/A,Bodyweight,N/A,45,Balance and ankle strength,Progress from double-leg Week 1
+2,7,2025-11-24,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light,N/A,30,Rotator cuff strengthening,Maintain from Week 1
+2,7,2025-11-24,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+3,1,2025-11-25,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+3,1,2025-11-25,Tuesday,Cardiovascular,HIIT Rowing: Work Interval,4,N/A,4,N/A,88-92%,240,High-intensity adaptation,4-minute intervals at high effort; stroke rate 26-28 SPM
+3,1,2025-11-25,Tuesday,Cardiovascular,HIIT Rowing: Recovery Interval,4,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Easy rowing; stroke rate 16-18 SPM
+3,1,2025-11-25,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Monitor HR recovery rate
+3,1,2025-11-25,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on lats and hamstrings
+
+3,2,2025-11-26,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+3,2,2025-11-26,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Light-Moderate,N/A,30,Scapular retraction,Increase reps from Week 2
+3,2,2025-11-26,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Light-Moderate,N/A,30,Scapular stabilization,May increase resistance
+3,2,2025-11-26,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,10 per arm,N/A,72%,N/A,60,Back strength progression,Increase weight; reduce reps
+3,2,2025-11-26,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,10,N/A,72%,N/A,60,Upper back and lat development,Increase weight; reduce reps
+3,2,2025-11-26,Wednesday,Upper Body Strength,Seated Cable Rows,3,10,N/A,72%,N/A,60,Mid-back strength,Increase weight; reduce reps
+3,2,2025-11-26,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Maintain from Week 2
+3,2,2025-11-26,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Moderate-Heavy,N/A,90,Grip endurance progression,Increase weight from Week 2
+3,2,2025-11-26,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,40-50 sec,N/A,N/A,60,Grip strength progression,Increase hang time
+3,2,2025-11-26,Wednesday,Upper Body Strength,Inverted Rows,3,8-10,N/A,Bodyweight,N/A,60,Horizontal pulling strength,New exercise for variety
+3,2,2025-11-26,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+3,3,2025-11-27,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition; Thanksgiving
+
+3,4,2025-11-28,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails
+3,4,2025-11-28,Friday,Cardiovascular,HIIT Running: Work Interval,6,N/A,3,N/A,87-90%,240,Improve VO2max and HR recovery,Add 1 interval from Week 2
+3,4,2025-11-28,Friday,Cardiovascular,HIIT Running: Recovery Interval,6,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+3,4,2025-11-28,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,HR recovery should be improving
+3,4,2025-11-28,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+3,5,2025-11-29,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare body for bike work,Shorter warm-up; body should adapt quickly
+3,5,2025-11-29,Saturday,On-Bike Riding,Starts Practice: 8 Starts,8,N/A,N/A,N/A,N/A,3 between starts,Explosive power and reaction time,Increase from Week 2
+3,5,2025-11-29,Saturday,On-Bike Riding,Race Pace Moto #1,1,N/A,20,N/A,Race Pace,15,Build race-specific endurance,Higher intensity than Week 2
+3,5,2025-11-29,Saturday,On-Bike Riding,Race Pace Moto #2,1,N/A,20,N/A,Race Pace,15,Build race-specific endurance,Match intensity of Moto #1
+3,5,2025-11-29,Saturday,On-Bike Riding,Jump Practice: Small to Medium Jumps,1,N/A,15,N/A,N/A,N/A,Progressive return to jumping,Start small; protect shoulders; technique focus
+3,5,2025-11-29,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; mental review
+3,5,2025-11-29,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus; extra shoulder attention
+
+3,6,2025-11-30,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+3,7,2025-12-01,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+3,7,2025-12-01,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,10,N/A,70%,N/A,120,Increase intensity,Progress to 70% 1RM
+3,7,2025-12-01,Monday,Lower Body Strength,Conventional Deadlifts,3,8,N/A,70%,N/A,120,Strengthen posterior chain,Increase weight from Week 2
+3,7,2025-12-01,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 15-20lb DBs,N/A,60,Unilateral strength progression,Increase weight from Week 2
+3,7,2025-12-01,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,10 per leg,N/A,Bodyweight + 10-15lb DB,N/A,60,Balance and hamstring strength,Progress from bilateral
+3,7,2025-12-01,Monday,Lower Body Strength,Plank,3,N/A,60 sec,N/A,N/A,60,Core stability maintenance,Same as Week 2
+3,7,2025-12-01,Monday,Lower Body Strength,Pallof Press,3,15 per side,N/A,Moderate,N/A,60,Anti-rotation core strength,Add reps from Week 2
+3,7,2025-12-01,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light-Moderate,N/A,30,Rotator cuff strengthening,May increase resistance slightly
+3,7,2025-12-01,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+4,1,2025-12-02,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+4,1,2025-12-02,Tuesday,Cardiovascular,Steady-State Rowing,1,N/A,45,N/A,72-77%,N/A,Build aerobic base,Longest steady-state session; stroke rate 20-22 SPM
+4,1,2025-12-02,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Monitor HR recovery; should be best yet
+4,1,2025-12-02,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard post-cardio stretching
+
+4,2,2025-12-03,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Standard warm-up
+4,2,2025-12-03,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Moderate,N/A,30,Scapular retraction,Maintain from Week 3
+4,2,2025-12-03,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Moderate,N/A,30,Scapular stabilization,Maintain from Week 3
+4,2,2025-12-03,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,8 per arm,N/A,75%,N/A,90,Back strength peak,Highest weight; reduce reps; increase rest
+4,2,2025-12-03,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,8,N/A,75%,N/A,90,Upper back and lat development,Highest weight; reduce reps
+4,2,2025-12-03,Wednesday,Upper Body Strength,Seated Cable Rows,3,8,N/A,75%,N/A,90,Mid-back strength peak,Highest weight; reduce reps
+4,2,2025-12-03,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Maintain from Week 3
+4,2,2025-12-03,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Heavy,N/A,90,Grip endurance peak,Highest weight of program
+4,2,2025-12-03,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,50-60 sec,N/A,N/A,60,Grip strength peak,Longest hang time
+4,2,2025-12-03,Wednesday,Upper Body Strength,Inverted Rows,3,10-12,N/A,Bodyweight,N/A,60,Horizontal pulling strength,Increase reps from Week 3
+4,2,2025-12-03,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+4,3,2025-12-04,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+4,4,2025-12-05,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Standard warm-up
+4,4,2025-12-05,Friday,Cardiovascular,HIIT Running: Work Interval,6,N/A,4,N/A,88-92%,240,Peak VO2max session,Longest work intervals (4 min)
+4,4,2025-12-05,Friday,Cardiovascular,HIIT Running: Recovery Interval,6,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Adequate recovery for 4-min intervals
+4,4,2025-12-05,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,HR recovery should be significantly improved from Week 1
+4,4,2025-12-05,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard post-run stretching
+
+4,5,2025-12-06,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare for race simulation,Quick warm-up
+4,5,2025-12-06,Saturday,On-Bike Riding,Starts Practice: 10 Starts,10,N/A,N/A,N/A,N/A,3 between starts,Peak start practice,Most starts of program; race simulation
+4,5,2025-12-06,Saturday,On-Bike Riding,Race Simulation Moto #1,1,N/A,25,N/A,Race Pace,20,Longest race-pace effort,Build to 25-min moto length
+4,5,2025-12-06,Saturday,On-Bike Riding,Race Simulation Moto #2,1,N/A,25,N/A,Race Pace,20,Longest race-pace effort,Match pace of Moto #1; mental toughness
+4,5,2025-12-06,Saturday,On-Bike Riding,Jump Practice: Full Range,1,N/A,15,N/A,N/A,N/A,Return to normal jumping,Should feel confident; maintain technique
+4,5,2025-12-06,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; reflect on 4-week progress
+4,5,2025-12-06,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Thorough full-body stretching
+
+4,6,2025-12-07,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+4,7,2025-12-08,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Standard warm-up
+4,7,2025-12-08,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,8,N/A,75%,N/A,120,Peak intensity week,Highest weight of 4-week base program
+4,7,2025-12-08,Monday,Lower Body Strength,Conventional Deadlifts,3,8,N/A,73%,N/A,120,Strengthen posterior chain,Increase weight from Week 3
+4,7,2025-12-08,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 20-25lb DBs,N/A,60,Unilateral strength peak,Highest weight of base program
+4,7,2025-12-08,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,10 per leg,N/A,Bodyweight + 15-20lb DB,N/A,60,Balance and hamstring strength,Increase weight from Week 3
+4,7,2025-12-08,Monday,Lower Body Strength,Plank with Shoulder Taps,3,20 taps,N/A,Bodyweight,N/A,60,Core stability progression,Add shoulder taps for difficulty
+4,7,2025-12-08,Monday,Lower Body Strength,Pallof Press,3,15 per side,N/A,Moderate-Heavy,N/A,60,Anti-rotation core strength,Increase resistance from Week 3
+4,7,2025-12-08,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Moderate,N/A,30,Rotator cuff strengthening,Maintain resistance
+4,7,2025-12-08,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Thorough stretching
+
+5,1,2025-12-09,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+5,1,2025-12-09,Tuesday,Cardiovascular,HIIT Rowing: Work Interval,5,N/A,4,N/A,88-92%,240,High-intensity progression,5 intervals at race-specific intensity; stroke rate 26-28 SPM
+5,1,2025-12-09,Tuesday,Cardiovascular,HIIT Rowing: Recovery Interval,5,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Easy rowing; allow heart rate to recover
+5,1,2025-12-09,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Monitor improving recovery rate
+5,1,2025-12-09,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on lats and hamstrings
+
+5,2,2025-12-10,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+5,2,2025-12-10,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Moderate,N/A,30,Scapular retraction,Maintain consistency
+5,2,2025-12-10,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,15 each,N/A,Moderate,N/A,30,Scapular stabilization,Increase reps for endurance
+5,2,2025-12-10,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,8 per arm,N/A,76%,N/A,90,Back strength progression,Slight increase from Week 4
+5,2,2025-12-10,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,8,N/A,76%,N/A,90,Upper back development,Slight increase from Week 4
+5,2,2025-12-10,Wednesday,Upper Body Strength,Seated Cable Rows,3,8,N/A,76%,N/A,90,Mid-back strength,Slight increase from Week 4
+5,2,2025-12-10,Wednesday,Upper Body Strength,Face Pulls,3,18,N/A,Moderate,N/A,45,Posterior shoulder endurance,Increase reps
+5,2,2025-12-10,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,75 sec,Heavy,N/A,90,Grip endurance progression,Increase time from Week 4
+5,2,2025-12-10,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,60 sec,N/A,N/A,60,Grip strength target,Aim for full 60 seconds
+5,2,2025-12-10,Wednesday,Upper Body Strength,Inverted Rows,3,12,N/A,Bodyweight,N/A,60,Horizontal pulling strength,Increase reps
+5,2,2025-12-10,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+5,3,2025-12-11,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+5,4,2025-12-12,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Easy warm-up
+5,4,2025-12-12,Friday,Cardiovascular,HIIT Running: Work Interval,7,N/A,4,N/A,88-92%,240,Peak aerobic capacity,7 intervals - highest volume
+5,4,2025-12-12,Friday,Cardiovascular,HIIT Running: Recovery Interval,7,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Maintain easy pace
+5,4,2025-12-12,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Recovery should be significantly improved
+5,4,2025-12-12,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Full lower body stretch
+
+5,5,2025-12-13,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare for race simulation,Quick warm-up
+5,5,2025-12-13,Saturday,On-Bike Riding,Starts Practice: 10 Starts,10,N/A,N/A,N/A,N/A,3 between starts,Maintain start quality,Consistency and technique
+5,5,2025-12-13,Saturday,On-Bike Riding,Race Simulation Moto #1,1,N/A,28,N/A,Race Pace,20,Extended race-pace effort,Increase duration from Week 4
+5,5,2025-12-13,Saturday,On-Bike Riding,Race Simulation Moto #2,1,N/A,28,N/A,Race Pace,20,Extended race-pace effort,Match intensity of Moto #1
+5,5,2025-12-13,Saturday,On-Bike Riding,Technical Drills: Whoops Section,1,N/A,15,N/A,N/A,N/A,Advanced technical skills,Body position and rhythm
+5,5,2025-12-13,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Mental and physical recovery
+5,5,2025-12-13,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+5,6,2025-12-14,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+5,7,2025-12-15,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Standard warm-up
+5,7,2025-12-15,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,8,N/A,76%,N/A,120,Intensity progression,Slight increase from Week 4
+5,7,2025-12-15,Monday,Lower Body Strength,Conventional Deadlifts,3,8,N/A,75%,N/A,120,Strengthen posterior chain,Increase from Week 4
+5,7,2025-12-15,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 25lb DBs,N/A,60,Unilateral strength peak,Increase weight
+5,7,2025-12-15,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,10 per leg,N/A,Bodyweight + 20lb DB,N/A,60,Balance and hamstring strength,Increase weight
+5,7,2025-12-15,Monday,Lower Body Strength,Plank with Shoulder Taps,3,24 taps,N/A,Bodyweight,N/A,60,Core stability progression,Add reps
+5,7,2025-12-15,Monday,Lower Body Strength,Pallof Press,3,18 per side,N/A,Moderate-Heavy,N/A,60,Anti-rotation core strength,Increase reps
+5,7,2025-12-15,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Moderate,N/A,30,Rotator cuff strengthening,Maintain
+5,7,2025-12-15,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Thorough stretching
+
+6,1,2025-12-16,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+6,1,2025-12-16,Tuesday,Cardiovascular,Steady-State Rowing,1,N/A,50,N/A,72-77%,N/A,Aerobic maintenance,Longest steady-state; stroke rate 20-22 SPM
+6,1,2025-12-16,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Monitor recovery improvements
+6,1,2025-12-16,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard stretching
+
+6,2,2025-12-17,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders
+6,2,2025-12-17,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Moderate,N/A,30,Scapular retraction,Maintain quality
+6,2,2025-12-17,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,15 each,N/A,Moderate,N/A,30,Scapular stabilization,Maintain
+6,2,2025-12-17,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,10 per arm,N/A,73%,N/A,60,Back strength endurance,Increase reps; reduce weight slightly
+6,2,2025-12-17,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,10,N/A,73%,N/A,60,Upper back endurance,Increase reps; reduce weight slightly
+6,2,2025-12-17,Wednesday,Upper Body Strength,Seated Cable Rows,3,10,N/A,73%,N/A,60,Mid-back endurance,Increase reps; reduce weight slightly
+6,2,2025-12-17,Wednesday,Upper Body Strength,Face Pulls,3,20,N/A,Moderate,N/A,45,Posterior shoulder endurance,Increase reps
+6,2,2025-12-17,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,75 sec,Heavy,N/A,90,Grip endurance maintenance,Maintain time and weight
+6,2,2025-12-17,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,60 sec,N/A,N/A,60,Grip strength maintenance,Full 60 seconds
+6,2,2025-12-17,Wednesday,Upper Body Strength,Inverted Rows,3,12-15,N/A,Bodyweight,N/A,60,Horizontal pulling endurance,High rep range
+6,2,2025-12-17,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+6,3,2025-12-18,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+6,4,2025-12-19,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Easy warm-up
+6,4,2025-12-19,Friday,Cardiovascular,HIIT Running: Work Interval,7,N/A,4,N/A,88-92%,240,Maintain aerobic capacity,7 intervals at peak intensity
+6,4,2025-12-19,Friday,Cardiovascular,HIIT Running: Recovery Interval,7,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Easy pace
+6,4,2025-12-19,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Monitor recovery quality
+6,4,2025-12-19,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Full lower body stretch
+
+6,5,2025-12-20,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare for race simulation,Quick warm-up
+6,5,2025-12-20,Saturday,On-Bike Riding,Starts Practice: 12 Starts,12,N/A,N/A,N/A,N/A,3 between starts,Peak start volume,Maximum starts; perfect technique
+6,5,2025-12-20,Saturday,On-Bike Riding,Race Simulation Moto #1,1,N/A,30,N/A,Race Pace,20,Full race simulation,30-minute moto at race pace
+6,5,2025-12-20,Saturday,On-Bike Riding,Race Simulation Moto #2,1,N/A,30,N/A,Race Pace,20,Full race simulation,Match Moto #1 intensity
+6,5,2025-12-20,Saturday,On-Bike Riding,Jump Practice: Full Range,1,N/A,15,N/A,N/A,N/A,Jumping confidence,All jumps at race speed
+6,5,2025-12-20,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Mental and physical recovery
+6,5,2025-12-20,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+6,6,2025-12-21,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+6,7,2025-12-22,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Standard warm-up
+6,7,2025-12-22,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,8,N/A,77%,N/A,120,Peak strength,Highest intensity of program
+6,7,2025-12-22,Monday,Lower Body Strength,Conventional Deadlifts,3,6,N/A,77%,N/A,150,Peak posterior chain strength,Higher intensity; lower reps; more rest
+6,7,2025-12-22,Monday,Lower Body Strength,Bulgarian Split Squats,3,8 per leg,N/A,Bodyweight + 25-30lb DBs,N/A,60,Unilateral peak strength,Reduce reps; increase weight
+6,7,2025-12-22,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,8 per leg,N/A,Bodyweight + 20-25lb DB,N/A,60,Peak unilateral hamstring,Reduce reps; increase weight
+6,7,2025-12-22,Monday,Lower Body Strength,Plank with Shoulder Taps,3,24 taps,N/A,Bodyweight,N/A,60,Core stability maintenance,Maintain reps
+6,7,2025-12-22,Monday,Lower Body Strength,Pallof Press,3,18 per side,N/A,Heavy,N/A,60,Anti-rotation peak,Maximum resistance
+6,7,2025-12-22,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Moderate,N/A,30,Rotator cuff strengthening,Maintain
+6,7,2025-12-22,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Thorough stretching
+
+7,1,2025-12-23,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Light taper week begins
+7,1,2025-12-23,Tuesday,Cardiovascular,HIIT Rowing: Work Interval,4,N/A,4,N/A,88-92%,240,Maintain intensity; reduce volume,Reduced to 4 intervals
+7,1,2025-12-23,Tuesday,Cardiovascular,HIIT Rowing: Recovery Interval,4,N/A,3,N/A,60-65%,N/A,Active recovery,Easy rowing
+7,1,2025-12-23,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Monitor recovery
+7,1,2025-12-23,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard stretching
+
+7,2,2025-12-24,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Light session
+7,2,2025-12-24,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Moderate,N/A,30,Scapular retraction,Maintain quality
+7,2,2025-12-24,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Moderate,N/A,30,Scapular stabilization,Maintain
+7,2,2025-12-24,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,10 per arm,N/A,70%,N/A,60,Back strength maintenance,Reduced intensity
+7,2,2025-12-24,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,10,N/A,70%,N/A,60,Upper back maintenance,Reduced intensity
+7,2,2025-12-24,Wednesday,Upper Body Strength,Seated Cable Rows,3,10,N/A,70%,N/A,60,Mid-back maintenance,Reduced intensity
+7,2,2025-12-24,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Maintain
+7,2,2025-12-24,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Moderate-Heavy,N/A,90,Grip maintenance,Reduced volume
+7,2,2025-12-24,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,45 sec,N/A,N/A,60,Grip maintenance,Reduced time
+7,2,2025-12-24,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+7,3,2025-12-25,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Christmas Day - focus on rest and nutrition
+
+7,4,2025-12-26,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Light warm-up
+7,4,2025-12-26,Friday,Cardiovascular,HIIT Running: Work Interval,5,N/A,3,N/A,87-90%,240,Maintain aerobic capacity,Reduced volume and intensity
+7,4,2025-12-26,Friday,Cardiovascular,HIIT Running: Recovery Interval,5,N/A,2,N/A,60-65%,N/A,Active recovery,Easy jog
+7,4,2025-12-26,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Easy cool-down
+7,4,2025-12-26,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Full stretch
+
+7,5,2025-12-27,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,12,N/A,N/A,N/A,Prepare for practice,Standard warm-up
+7,5,2025-12-27,Saturday,On-Bike Riding,Starts Practice: 8 Starts,8,N/A,N/A,N/A,N/A,3 between starts,Quality starts,Focus on technique
+7,5,2025-12-27,Saturday,On-Bike Riding,Race Pace Moto #1,1,N/A,25,N/A,Race Pace,15,Moderate moto,Reduced volume from Week 6
+7,5,2025-12-27,Saturday,On-Bike Riding,Race Pace Moto #2,1,N/A,25,N/A,Race Pace,15,Moderate moto,Maintain quality
+7,5,2025-12-27,Saturday,On-Bike Riding,Technical Drills: Cornering,1,N/A,15,N/A,N/A,N/A,Skill maintenance,Polish techniques
+7,5,2025-12-27,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Easy laps
+7,5,2025-12-27,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body stretch
+
+7,6,2025-12-28,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+7,7,2025-12-29,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Light session
+7,7,2025-12-29,Monday,Lower Body Strength,Goblet Squats,3,10,N/A,65%,N/A,90,Active recovery strength,Reduced intensity
+7,7,2025-12-29,Monday,Lower Body Strength,Romanian Deadlifts,3,10,N/A,65%,N/A,90,Posterior chain maintenance,Reduced intensity
+7,7,2025-12-29,Monday,Lower Body Strength,Walking Lunges,3,10 per leg,N/A,Bodyweight,N/A,60,Movement quality,Bodyweight only
+7,7,2025-12-29,Monday,Lower Body Strength,Plank,3,N/A,45 sec,N/A,N/A,60,Core maintenance,Reduced time
+7,7,2025-12-29,Monday,Lower Body Strength,Pallof Press,3,12 per side,N/A,Moderate,N/A,60,Anti-rotation maintenance,Reduced volume
+7,7,2025-12-29,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light-Moderate,N/A,30,Rotator cuff maintenance,Maintain
+7,7,2025-12-29,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Thorough stretching
+
+8,1,2025-12-30,Tuesday,Cardiovascular,Warm-up: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Deload week - light intensity
+8,1,2025-12-30,Tuesday,Cardiovascular,Steady-State Rowing,1,N/A,35,N/A,70-75%,N/A,Active recovery cardio,Reduced volume; comfortable pace; stroke rate 18-20 SPM
+8,1,2025-12-30,Tuesday,Cardiovascular,Cool-down: Easy Rowing,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Easy cool-down
+8,1,2025-12-30,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard stretching
+
+8,2,2025-12-31,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Light session
+8,2,2025-12-31,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Light-Moderate,N/A,30,Scapular retraction,Maintain quality
+8,2,2025-12-31,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Light-Moderate,N/A,30,Scapular stabilization,Maintain
+8,2,2025-12-31,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,12 per arm,N/A,65%,N/A,60,Back strength maintenance,Deload intensity
+8,2,2025-12-31,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,12,N/A,65%,N/A,60,Upper back maintenance,Deload intensity
+8,2,2025-12-31,Wednesday,Upper Body Strength,Seated Cable Rows,3,12,N/A,65%,N/A,60,Mid-back maintenance,Deload intensity
+8,2,2025-12-31,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Light-Moderate,N/A,45,Posterior shoulder,Maintain
+8,2,2025-12-31,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,45 sec,Moderate,N/A,90,Grip maintenance,Reduced time
+8,2,2025-12-31,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,30 sec,N/A,N/A,60,Grip maintenance,Reduced time
+8,2,2025-12-31,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+8,3,2026-01-01,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,New Year's Day - complete rest
+
+8,4,2026-01-02,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for light session,Easy warm-up
+8,4,2026-01-02,Friday,Cardiovascular,Tempo Running,1,N/A,25,N/A,75-80%,N/A,Active recovery run,Comfortable sustained pace
+8,4,2026-01-02,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Easy cool-down
+8,4,2026-01-02,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Full stretch
+
+8,5,2026-01-03,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,12,N/A,N/A,N/A,Prepare for final session,Standard warm-up
+8,5,2026-01-03,Saturday,On-Bike Riding,Starts Practice: 6 Starts,6,N/A,N/A,N/A,N/A,3 between starts,Quality starts,Perfect technique focus
+8,5,2026-01-03,Saturday,On-Bike Riding,Race Pace Moto,1,N/A,30,N/A,Race Pace,N/A,Final confidence builder,Single quality moto
+8,5,2026-01-03,Saturday,On-Bike Riding,Technical Skills Review,1,N/A,20,N/A,N/A,N/A,Polish all skills,Cornering; jumping; braking
+8,5,2026-01-03,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Reflect on 8-week journey
+8,5,2026-01-03,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body stretch
+
+8,6,2026-01-04,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and celebration,Celebrate 8-week program completion; assess readiness
+
+8,7,2026-01-05,Monday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Final recovery day,Prepare for maintenance phase or competition
+
