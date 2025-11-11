@@ -1,0 +1,181 @@
+Week,Day,Day_of_Week,Session_Type,Exercise,Sets,Reps,Duration_Min,Intensity_Percent_1RM,Intensity_Percent_HRmax,Rest_Between_Sets_Sec,Goal_Target,Notes
+1,1,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+1,1,Monday,Lower Body Strength,Goblet Squats,3,10,N/A,60%,N/A,90,Build leg strength and core stability,Keep chest up; weight close to chest
+1,1,Monday,Lower Body Strength,Romanian Deadlifts,3,10,N/A,60%,N/A,90,Strengthen posterior chain,Slight knee bend; feel hamstring stretch
+1,1,Monday,Lower Body Strength,Walking Lunges,3,10 per leg,N/A,Bodyweight,N/A,60,Improve balance and unilateral strength,Maintain upright torso
+1,1,Monday,Lower Body Strength,Plank,3,N/A,45 sec,N/A,N/A,60,Core stability and shoulder safety,Neutral spine; squeeze glutes
+1,1,Monday,Lower Body Strength,Side Plank,3,N/A,30 sec per side,N/A,N/A,60,Lateral core stability,Stack hips; avoid sagging
+1,1,Monday,Lower Body Strength,Calf Raises,3,15,N/A,Bodyweight,N/A,45,Ankle stability for bike control,Full range of motion; pause at top
+1,1,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light,N/A,30,Rotator cuff strengthening,Elbow at 90°; slow controlled movement
+1,1,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+1,2,Tuesday,Cardiovascular,Warm-up: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Gradually increase intensity
+1,2,Tuesday,Cardiovascular,Steady-State Cycling,1,N/A,35,N/A,70-75%,N/A,Build aerobic base,Maintain consistent cadence 80-90 RPM
+1,2,Tuesday,Cardiovascular,Cool-down: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Monitor heart rate dropping below 120 bpm
+1,2,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on quads and hip flexors
+
+1,3,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+1,3,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Light,N/A,30,Scapular retraction and posterior deltoid,Squeeze shoulder blades together
+1,3,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,10 each,N/A,Light,N/A,30,Scapular stabilization,Lie prone on bench; thumbs up
+1,3,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,12 per arm,N/A,65%,N/A,60,Back strength without anterior deltoid stress,Avoid torso rotation
+1,3,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,12,N/A,65%,N/A,60,Upper back and lat development,Avoid leaning back excessively
+1,3,Wednesday,Upper Body Strength,Seated Cable Rows,3,12,N/A,65%,N/A,60,Mid-back strength,Keep chest up; pull to sternum
+1,3,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Light-Moderate,N/A,45,Posterior shoulder and upper back,Pull to face level; external rotation at end
+1,3,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,45 sec,Moderate,N/A,90,Grip endurance for handlebars,Walk with controlled posture
+1,3,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,20-30 sec,N/A,N/A,60,Grip strength and shoulder decompression,Relax shoulders; active hang
+1,3,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+1,4,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+1,5,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails
+1,5,Friday,Cardiovascular,HIIT Running: Work Interval,4,N/A,3,N/A,85-88%,240,Improve VO2max and HR recovery,Hard but sustainable; not all-out sprint
+1,5,Friday,Cardiovascular,HIIT Running: Recovery Interval,4,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+1,5,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Monitor HR drop; aim for <120 bpm
+1,5,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+1,6,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,15,N/A,N/A,N/A,Prepare body for bike work,Check bike and get comfortable
+1,6,Saturday,On-Bike Riding,Technique Focus: Body Positioning Drills,1,N/A,20,N/A,N/A,N/A,Reestablish neuromuscular patterns,Standing/sitting transitions; weight distribution
+1,6,Saturday,On-Bike Riding,Cornering Practice: Rut Riding,1,N/A,15,N/A,N/A,N/A,Technical skill development,Inside/outside lines; body position
+1,6,Saturday,On-Bike Riding,Light Moto Simulation,1,N/A,12,N/A,N/A,5,Build confidence and endurance,Easy pace; focus on smoothness not speed
+1,6,Saturday,On-Bike Riding,Braking Drills: Progressive Braking,1,N/A,10,N/A,N/A,N/A,Rebuild brake feel and control,Front/rear brake balance
+1,6,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery and reflection,Slow laps; mental review of session
+1,6,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+1,7,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+2,1,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+2,1,Monday,Lower Body Strength,Goblet Squats,3,12,N/A,65%,N/A,90,Progress volume,Slightly heavier than Week 1
+2,1,Monday,Lower Body Strength,Romanian Deadlifts,3,10,N/A,65%,N/A,90,Strengthen posterior chain,Increase weight from Week 1
+2,1,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 10-15lb DBs,N/A,60,Unilateral strength and balance,Back foot elevated; upright torso
+2,1,Monday,Lower Body Strength,Plank,3,N/A,60 sec,N/A,N/A,60,Core stability progression,Add 15 seconds from Week 1
+2,1,Monday,Lower Body Strength,Pallof Press,3,12 per side,N/A,Light-Moderate,N/A,60,Anti-rotation core strength,Critical for bike control
+2,1,Monday,Lower Body Strength,Single-Leg Calf Raises,3,12 per leg,N/A,Bodyweight,N/A,45,Balance and ankle strength,Progress from double-leg Week 1
+2,1,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light,N/A,30,Rotator cuff strengthening,Maintain from Week 1
+2,1,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+2,2,Tuesday,Cardiovascular,Warm-up: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Gradually increase intensity
+2,2,Tuesday,Cardiovascular,Steady-State Cycling,1,N/A,40,N/A,72-76%,N/A,Build aerobic base,Increase 5 min from Week 1; slightly higher intensity
+2,2,Tuesday,Cardiovascular,Cool-down: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Monitor heart rate recovery
+2,2,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on quads and hip flexors
+
+2,3,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+2,3,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,20,N/A,Light,N/A,30,Scapular retraction,Consistent with Week 1
+2,3,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Light,N/A,30,Scapular stabilization,Add 2 reps from Week 1
+2,3,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,12 per arm,N/A,68%,N/A,60,Back strength progression,Slight weight increase
+2,3,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,12,N/A,68%,N/A,60,Upper back and lat development,Increase weight slightly
+2,3,Wednesday,Upper Body Strength,Seated Cable Rows,3,12,N/A,68%,N/A,60,Mid-back strength,Increase weight slightly
+2,3,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Increase resistance from Week 1
+2,3,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Moderate,N/A,90,Grip endurance progression,Add 15 seconds or 5-10 lbs
+2,3,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,30-40 sec,N/A,N/A,60,Grip strength progression,Increase hang time
+2,3,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+2,4,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+2,5,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails
+2,5,Friday,Cardiovascular,HIIT Running: Work Interval,5,N/A,3,N/A,86-89%,240,Improve VO2max and HR recovery,Add 1 interval from Week 1
+2,5,Friday,Cardiovascular,HIIT Running: Recovery Interval,5,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+2,5,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,Monitor HR drop; should be faster than Week 1
+2,5,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+2,6,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,12,N/A,N/A,N/A,Prepare body for bike work,Shorter warm-up than Week 1
+2,6,Saturday,On-Bike Riding,Technique Focus: Line Selection Drills,1,N/A,15,N/A,N/A,N/A,Improve decision-making,Multiple line choices; smooth transitions
+2,6,Saturday,On-Bike Riding,Cornering Practice: Speed Increase,1,N/A,15,N/A,N/A,N/A,Technical skill development,Higher speed than Week 1; maintain control
+2,6,Saturday,On-Bike Riding,Moderate Moto #1,1,N/A,15,N/A,Moderate,10,Build race-specific endurance,Moderate pace; sustainable
+2,6,Saturday,On-Bike Riding,Moderate Moto #2,1,N/A,15,N/A,Moderate,10,Build race-specific endurance,Maintain consistency with Moto #1
+2,6,Saturday,On-Bike Riding,Starts Practice: 5 Starts,5,N/A,N/A,N/A,N/A,3 between starts,Explosive power and technique,Focus on reaction time and first 3 turns
+2,6,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; mental review of session
+2,6,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus
+
+2,7,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+3,1,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Focus on hips and ankles
+3,1,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,10,N/A,70%,N/A,120,Increase intensity,Progress to 70% 1RM
+3,1,Monday,Lower Body Strength,Conventional Deadlifts,3,8,N/A,70%,N/A,120,Strengthen posterior chain,Increase weight from Week 2
+3,1,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 15-20lb DBs,N/A,60,Unilateral strength progression,Increase weight from Week 2
+3,1,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,10 per leg,N/A,Bodyweight + 10-15lb DB,N/A,60,Balance and hamstring strength,Progress from bilateral
+3,1,Monday,Lower Body Strength,Plank,3,N/A,60 sec,N/A,N/A,60,Core stability maintenance,Same as Week 2
+3,1,Monday,Lower Body Strength,Pallof Press,3,15 per side,N/A,Moderate,N/A,60,Anti-rotation core strength,Add reps from Week 2
+3,1,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Light-Moderate,N/A,30,Rotator cuff strengthening,May increase resistance slightly
+3,1,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Focus on legs and hips
+
+3,2,Tuesday,Cardiovascular,Warm-up: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+3,2,Tuesday,Cardiovascular,HIIT Cycling: Work Interval,4,N/A,4,N/A,88-92%,240,High-intensity adaptation,4-minute intervals at high effort
+3,2,Tuesday,Cardiovascular,HIIT Cycling: Recovery Interval,4,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Easy spinning
+3,2,Tuesday,Cardiovascular,Cool-down: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Enhance recovery and HR return,Monitor HR recovery rate
+3,2,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on quads and hip flexors
+
+3,3,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Focus on shoulders and thoracic spine
+3,3,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Light-Moderate,N/A,30,Scapular retraction,Increase reps from Week 2
+3,3,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Light-Moderate,N/A,30,Scapular stabilization,May increase resistance
+3,3,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,10 per arm,N/A,72%,N/A,60,Back strength progression,Increase weight; reduce reps
+3,3,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,10,N/A,72%,N/A,60,Upper back and lat development,Increase weight; reduce reps
+3,3,Wednesday,Upper Body Strength,Seated Cable Rows,3,10,N/A,72%,N/A,60,Mid-back strength,Increase weight; reduce reps
+3,3,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Maintain from Week 2
+3,3,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Moderate-Heavy,N/A,90,Grip endurance progression,Increase weight from Week 2
+3,3,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,40-50 sec,N/A,N/A,60,Grip strength progression,Increase hang time
+3,3,Wednesday,Upper Body Strength,Inverted Rows,3,8-10,N/A,Bodyweight,N/A,60,Horizontal pulling strength,New exercise for variety
+3,3,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Focus on lats and chest
+
+3,4,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+3,5,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Very easy pace on trails
+3,5,Friday,Cardiovascular,HIIT Running: Work Interval,6,N/A,3,N/A,87-90%,240,Improve VO2max and HR recovery,Add 1 interval from Week 2
+3,5,Friday,Cardiovascular,HIIT Running: Recovery Interval,6,N/A,2,N/A,60-65%,N/A,Active recovery between intervals,Easy jog or fast walk
+3,5,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,HR recovery should be improving
+3,5,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Focus on calves and hamstrings
+
+3,6,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare body for bike work,Shorter warm-up; body should adapt quickly
+3,6,Saturday,On-Bike Riding,Starts Practice: 8 Starts,8,N/A,N/A,N/A,N/A,3 between starts,Explosive power and reaction time,Increase from Week 2
+3,6,Saturday,On-Bike Riding,Race Pace Moto #1,1,N/A,20,N/A,Race Pace,15,Build race-specific endurance,Higher intensity than Week 2
+3,6,Saturday,On-Bike Riding,Race Pace Moto #2,1,N/A,20,N/A,Race Pace,15,Build race-specific endurance,Match intensity of Moto #1
+3,6,Saturday,On-Bike Riding,Jump Practice: Small to Medium Jumps,1,N/A,15,N/A,N/A,N/A,Progressive return to jumping,Start small; protect shoulders; technique focus
+3,6,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; mental review
+3,6,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Full body focus; extra shoulder attention
+
+3,7,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+4,1,Monday,Lower Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare joints and muscles,Standard warm-up
+4,1,Monday,Lower Body Strength,Back Squats (if available) or Goblet Squats,3,8,N/A,75%,N/A,120,Peak intensity week,Highest weight of 4-week program
+4,1,Monday,Lower Body Strength,Conventional Deadlifts,3,8,N/A,73%,N/A,120,Strengthen posterior chain,Increase weight from Week 3
+4,1,Monday,Lower Body Strength,Bulgarian Split Squats,3,10 per leg,N/A,Bodyweight + 20-25lb DBs,N/A,60,Unilateral strength peak,Highest weight of program
+4,1,Monday,Lower Body Strength,Single-Leg Romanian Deadlifts,3,10 per leg,N/A,Bodyweight + 15-20lb DB,N/A,60,Balance and hamstring strength,Increase weight from Week 3
+4,1,Monday,Lower Body Strength,Plank with Shoulder Taps,3,20 taps,N/A,Bodyweight,N/A,60,Core stability progression,Add shoulder taps for difficulty
+4,1,Monday,Lower Body Strength,Pallof Press,3,15 per side,N/A,Moderate-Heavy,N/A,60,Anti-rotation core strength,Increase resistance from Week 3
+4,1,Monday,Lower Body Strength,Shoulder Prehab: External Rotation with Band,3,15 per arm,N/A,Moderate,N/A,30,Rotator cuff strengthening,Maintain resistance
+4,1,Monday,Lower Body Strength,Cool-down: Static Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility and recovery,Thorough stretching
+
+4,2,Tuesday,Cardiovascular,Warm-up: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Prepare cardiovascular system,Standard warm-up
+4,2,Tuesday,Cardiovascular,Steady-State Cycling,1,N/A,50,N/A,72-77%,N/A,Build aerobic base,Longest steady-state session
+4,2,Tuesday,Cardiovascular,Cool-down: Easy Cycling,1,N/A,10,N/A,60-65%,N/A,Enhance recovery,Monitor HR recovery; should be best yet
+4,2,Tuesday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard post-cardio stretching
+
+4,3,Wednesday,Upper Body Strength,Warm-up: Dynamic Stretching,1,N/A,10,N/A,N/A,N/A,Prepare upper body,Standard warm-up
+4,3,Wednesday,Upper Body Strength,Shoulder Prehab: Band Pull-Aparts,3,25,N/A,Moderate,N/A,30,Scapular retraction,Maintain from Week 3
+4,3,Wednesday,Upper Body Strength,Shoulder Prehab: Y-T-W Raises,3,12 each,N/A,Moderate,N/A,30,Scapular stabilization,Maintain from Week 3
+4,3,Wednesday,Upper Body Strength,Single-Arm Dumbbell Rows,3,8 per arm,N/A,75%,N/A,90,Back strength peak,Highest weight; reduce reps; increase rest
+4,3,Wednesday,Upper Body Strength,Lat Pulldowns (Neutral Grip),3,8,N/A,75%,N/A,90,Upper back and lat development,Highest weight; reduce reps
+4,3,Wednesday,Upper Body Strength,Seated Cable Rows,3,8,N/A,75%,N/A,90,Mid-back strength peak,Highest weight; reduce reps
+4,3,Wednesday,Upper Body Strength,Face Pulls,3,15,N/A,Moderate,N/A,45,Posterior shoulder,Maintain from Week 3
+4,3,Wednesday,Upper Body Strength,Farmer Carries,3,N/A,60 sec,Heavy,N/A,90,Grip endurance peak,Highest weight of program
+4,3,Wednesday,Upper Body Strength,Dead Hangs from Bar,3,N/A,50-60 sec,N/A,N/A,60,Grip strength peak,Longest hang time
+4,3,Wednesday,Upper Body Strength,Inverted Rows,3,10-12,N/A,Bodyweight,N/A,60,Horizontal pulling strength,Increase reps from Week 3
+4,3,Wednesday,Upper Body Strength,Cool-down: Upper Body Stretching,1,N/A,10,N/A,N/A,N/A,Flexibility,Thorough stretching
+
+4,4,Thursday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Focus on sleep 8+ hours and nutrition
+
+4,5,Friday,Cardiovascular,Warm-up: Easy Running,1,N/A,10,N/A,60-65%,N/A,Prepare for intervals,Standard warm-up
+4,5,Friday,Cardiovascular,HIIT Running: Work Interval,6,N/A,4,N/A,88-92%,240,Peak VO2max session,Longest work intervals (4 min)
+4,5,Friday,Cardiovascular,HIIT Running: Recovery Interval,6,N/A,3,N/A,60-65%,N/A,Active recovery between intervals,Adequate recovery for 4-min intervals
+4,5,Friday,Cardiovascular,Cool-down: Easy Running,1,N/A,10,N/A,60-65%,N/A,Enhance parasympathetic recovery,HR recovery should be significantly improved from Week 1
+4,5,Friday,Cardiovascular,Post-Exercise Stretching,1,N/A,5,N/A,N/A,N/A,Flexibility,Standard post-run stretching
+
+4,6,Saturday,On-Bike Riding,Warm-up: Easy Riding,1,N/A,10,N/A,N/A,N/A,Prepare for race simulation,Quick warm-up
+4,6,Saturday,On-Bike Riding,Starts Practice: 10 Starts,10,N/A,N/A,N/A,N/A,3 between starts,Peak start practice,Most starts of program; race simulation
+4,6,Saturday,On-Bike Riding,Race Simulation Moto #1,1,N/A,25,N/A,Race Pace,20,Longest race-pace effort,Build to 25-min moto length
+4,6,Saturday,On-Bike Riding,Race Simulation Moto #2,1,N/A,25,N/A,Race Pace,20,Longest race-pace effort,Match pace of Moto #1; mental toughness
+4,6,Saturday,On-Bike Riding,Jump Practice: Full Range,1,N/A,15,N/A,N/A,N/A,Return to normal jumping,Should feel confident; maintain technique
+4,6,Saturday,On-Bike Riding,Cool-down: Easy Riding,1,N/A,10,N/A,N/A,N/A,Recovery,Slow laps; reflect on 4-week progress
+4,6,Saturday,On-Bike Riding,Post-Ride Stretching,1,N/A,10,N/A,N/A,N/A,Prevent stiffness,Thorough full-body stretching
+
+4,7,Sunday,REST,Complete Rest Day,N/A,N/A,N/A,N/A,N/A,N/A,Recovery and adaptation,Celebrate 4-week completion; prepare for maintenance phase
+
